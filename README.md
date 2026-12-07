@@ -1,4 +1,4 @@
-# Bonjour, moi c’est Adam 👋
+# Bonjour, moi c’est Adam Bibilou 👋
 
 🎓 Étudiant en **5e année de Développement Digital des Systèmes d’Information (DDSI) à l’EMSI Tanger**.
 
